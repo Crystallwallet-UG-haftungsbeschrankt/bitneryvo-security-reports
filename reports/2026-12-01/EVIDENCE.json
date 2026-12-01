@@ -1,0 +1,40 @@
+{
+  "title": "BitNeryvo first successful RNG capture",
+  "date": "2026-12-01",
+  "publisher": "Crystallwallet UG (haftungsbeschränkt) · TEDDYSOLUTIONS",
+  "scope": "One raw RNG capture on a separate laboratory board; exploratory assessment",
+  "sample_format": "Each raw bit serialized as one byte of value 0 or 1 for the assessment",
+  "mode": "RAW100_STREAM",
+  "raw_bit_count": 1000128,
+  "packed_byte_count": 125016,
+  "block_size_bits": 192,
+  "block_count": 5209,
+  "counts": {
+    "zero_bits": 511989,
+    "one_bits": 488139,
+    "max_run_bits": 19,
+    "same_pairs": 503057,
+    "flip_pairs": 497070,
+    "repeated_192bit_blocks": 0
+  },
+  "discarded_samples": 0,
+  "raw_capture_sha256": "38966a9b773d2c5abaaa4383c2c16cf79dff7153b4f9d65d00cf608826ab7fbb",
+  "assessment_input_sha256": "b7ea24e338574ee1a30475967ed96a79f96067b20261204b99264f38766bcb7b",
+  "assessment_tool": "https://github.com/usnistgov/SP800-90B_EntropyAssessment",
+  "assessment_tool_commit": "87c104d0ed4cbc96103e7b8b38d6f2c7e0a6b289",
+  "assessment_tool_binary_sha256": "a554d1a7d631bc1f4364c69264c124cc43840d38b30e9c15e77ead76dfd91413",
+  "command": "ea_non_iid -i -a -v samples-all.bin 1",
+  "assessment_exit_code": 0,
+  "exploratory_H_original_bits_per_raw_sample": 0.793137,
+  "limiting_estimator": "Compression",
+  "internal_health_tests_and_conditioning": "Bypassed in raw laboratory mode",
+  "entropy256_confirmed": false,
+  "physical_entropy_qualified": false,
+  "limitations": [
+    "A single capture does not qualify the physical entropy source.",
+    "Physical sample order and dataset eligibility remain unverified.",
+    "Source model, restart series and operating-condition assessment are incomplete.",
+    "Mapping to production conditioning and the 32-byte wallet output remains unqualified.",
+    "This is a project measurement, not an external audit or NIST certification."
+  ]
+}

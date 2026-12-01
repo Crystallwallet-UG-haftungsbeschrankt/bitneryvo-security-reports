@@ -1,0 +1,9 @@
+BitNeryvo RNG measurement report
+Copyright 2026 Crystallwallet UG (haftungsbeschränkt) · TEDDYSOLUTIONS
+
+The report contains measurements performed by the project and an exploratory
+assessment using the NIST Entropy Assessment Tool. It does not represent a
+NIST certification or an external security audit.
+
+Referenced standards and third-party tools remain the work of their respective
+authors. This repository publishes documentation, not firmware or signing keys.
